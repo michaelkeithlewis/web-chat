@@ -1,0 +1,14 @@
+{
+  "name": "web-chat",
+  "version": "1.0.0",
+  "description": "Local network web chat for closed networks",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "npm install && node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0"
+  }
+}
