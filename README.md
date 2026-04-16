@@ -41,20 +41,25 @@ PORT=8080 npm start
 
 ## Features
 
-- Real-time messaging (WebSockets)
-- Typing indicators
-- Online user list
-- Message history for new joiners (last 500 messages)
-- Auto-reconnect on connection loss
-- Responsive dark UI (mobile + desktop)
-- Zero configuration
+- **Real-time messaging** — WebSocket-powered instant chat
+- **Walkie-talkie voice messages** — Hold the mic button to record, release to send. Recipients hear it immediately with auto-play
+- **File & image attachments** — Send photos, documents, and any file up to 25 MB. Images display inline; files show as download cards
+- **iMessage-style UI** — Blue outgoing bubbles, smooth animations, dark theme
+- **Typing & talking indicators** — See who's typing or recording a voice message in real time
+- **Online user list** — See everyone currently connected
+- **Message history** — New joiners see the last 500 messages
+- **Auto-reconnect** — Seamlessly reconnects on connection loss
+- **Responsive design** — Works on phones, tablets, and desktops
+- **Settings** — Customize display name, text size, flash alerts, and auto-play voice
+- **Zero configuration** — No env files, no database, no build step
 
 ## How It Works
 
-- **Server:** Node.js + Express + Socket.IO
+- **Server:** Node.js + Express + Socket.IO + Multer (file uploads)
 - **Client:** Single HTML page, no build step
-- **Storage:** In-memory while the server runs (messages are not persisted to disk)
+- **Storage:** In-memory while the server runs (messages are not persisted to disk). Uploaded files are stored in an `uploads/` directory
 - **Auth:** Display name only — no passwords, no signups
+- **Voice:** Uses the browser's MediaRecorder API for push-to-talk recording
 
 ## License
 
